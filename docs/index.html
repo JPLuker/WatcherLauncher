@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="WatcherLauncher is an Android TV launcher for media center owners.">
 <title>WatcherLauncher for Android TV</title>
-<link rel="stylesheet" href="style.css?v=10">
+<link rel="stylesheet" href="style.css?v=12">
 </head>
 <body>
 <nav class="section-nav" aria-label="Page sections" hidden>
@@ -15,21 +15,26 @@
 </div>
 </nav>
 <main id="top">
-<section class="opening">
+<section class="opening" aria-labelledby="headline">
 <div class="wrap hero">
-<div>
-<h1>WatcherLauncher</h1>
-<p>An Android TV launcher for media center owners. Bring your library, live channels, videos and music to one home screen.</p>
-<a class="button" href="https://github.com/JPLuker/WatcherLauncher/releases/tag/source-alpha-1">View source alpha ↗</a>
+<div class="hero-copy">
+<p class="wordmark">WatcherLauncher</p>
+<h1 id="headline">Your library.<br>Your home screen.</h1>
+<p class="lead">An Android TV launcher for media center owners. Movies, live channels, videos and music, right when you turn on the TV.</p>
+<div class="hero-actions">
+<a class="button" href="https://github.com/JPLuker/WatcherLauncher/releases/tag/source-alpha-1">View the alpha <span aria-hidden="true">↗</span></a>
+<a class="quiet-link" href="#center">Explore features <span aria-hidden="true">↓</span></a>
 </div>
-<div class="tv-frame"><img src="classics-tv.webp" alt="WatcherLauncher on Android TV, showing Metropolis and a row of original film posters." width="1280" height="720" fetchpriority="high"></div>
+</div>
+<figure class="hero-screen"><div class="tv-frame"><img src="classics-tv.webp" alt="WatcherLauncher on Android TV, with Metropolis featured above a shelf of film posters." width="1280" height="720" fetchpriority="high"></div></figure>
 </div>
 </section>
 <section class="media" aria-labelledby="center">
 <div class="wrap media-layout">
 <div>
-<h2 id="center">Built for your media center</h2>
-<p>Bring your Plex library to your Android TV home screen. Browse movies and shows, pick up where you left off, and find what’s new.</p>
+<p class="section-name">Media center</p>
+<h2 id="center">Pick up where you left off.</h2>
+<p>Bring your Plex library to the home screen. Resume a movie, see what’s new, or browse your shows without opening a separate app.</p>
 </div>
 <div class="poster-wall" aria-label="Original theatrical posters in the demo library">
 <img src="posters/102.webp" alt="Metropolis" width="260" height="350">
@@ -42,21 +47,26 @@
 </div>
 </section>
 <section class="showcase videos" aria-labelledby="youtube"><div class="wrap feature-panel">
-<h2 id="youtube">YouTube</h2><p>Browse subscriptions, recommendations and watch history from your remote. Choose what plays next and leave Shorts off unless you want them.</p>
+<div class="feature-copy"><p class="section-name">YouTube</p><h2 id="youtube">Back to your favourite channels.</h2><p>Browse subscriptions, recommendations and watch history from your remote. Choose what plays next and leave Shorts off unless you want them.</p></div>
+<div class="tv-frame feature-shot"><img src="watcher-videos.webp" alt="Watcher’s YouTube tab showing real videos from NASA Goddard." width="1280" height="720"></div>
 </div></section>
 <section class="showcase audio" aria-labelledby="audio"><div class="wrap feature-panel">
-<h2 id="audio">Audio</h2><p>Browse artists, albums and tracks from Plex. Shuffle an artist or start a genre station with one press.</p>
+<div class="feature-copy"><p class="section-name">Audio</p><h2 id="audio">Put something on.</h2><p>Browse artists, albums and tracks from Plex. Shuffle an artist or start a genre station with one press.</p></div>
+<div class="tv-frame feature-shot"><img src="watcher-audio.webp" alt="Watcher’s Audio tab showing genre radio and original record artwork." width="1280" height="720"></div>
 </div></section>
 <section class="showcase live" aria-labelledby="live-tv"><div class="wrap feature-panel">
-<h2 id="live-tv">Live TV</h2><p>See what’s playing now and what’s coming up in the channel guide. Connect through Plex DVR or use Tunarr directly.</p>
+<div class="feature-copy"><p class="section-name">Live TV</p><h2 id="live-tv">See what’s on now.</h2><p>See what’s playing now and what’s coming up in the channel guide. Connect through Plex DVR or use Tunarr directly.</p></div>
+<div class="tv-frame feature-shot"><img src="watcher-guide.webp" alt="Watcher’s TV schedule with a configured example lineup." width="1280" height="720"></div>
 </div></section>
 <section class="showcase games" aria-labelledby="romm"><div class="wrap feature-panel">
-<h2 id="romm">RomM</h2><p>Browse a RomM game library from the Games tab. Scan the setup code to enter your server address on your phone.</p>
+<div class="feature-copy"><p class="section-name">RomM</p><h2 id="romm">Find something to play.</h2><p>Browse a RomM game library from the Games tab. Scan the setup code to enter your server address on your phone.</p></div>
+<div class="tv-frame feature-shot"><img src="watcher-games.webp" alt="Watcher’s RomM tab showing open-source games with game artwork." width="1280" height="720"></div>
 </div></section>
 <section class="party" aria-labelledby="movie-night">
 <div class="wrap">
 <div class="party-copy">
-<h2 id="movie-night">Watch Party</h2>
+<p class="section-name">Watch Party</p>
+<h2 id="movie-night">Pick a movie together.</h2>
 <p>Scan the TV’s QR code, browse the shelves on your phone, and send a trailer to the big screen.</p>
 </div>
 <figure class="scene" aria-label="Movie Night on a TV and two phones">
@@ -86,7 +96,7 @@
 </section>
 <section class="source-section"><div class="wrap source-layout">
 <h2 id="alpha">Source</h2>
-<div><p>Browse the WatcherLauncher source, read the build instructions, and follow development on GitHub. The public alpha contains the original prototype; the screens above show a newer version.</p>
+<div><p>Browse the WatcherLauncher source, read the build instructions, and follow development on GitHub. The public alpha contains the original prototype; the screenshots show a newer build.</p>
 <a class="button" href="https://github.com/JPLuker/WatcherLauncher">View on GitHub ↗</a></div>
 </div></section>
 </main>
