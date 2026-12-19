@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="WatcherLauncher is an Android TV launcher for media center owners.">
 <title>WatcherLauncher for Android TV</title>
-<link rel="stylesheet" href="style.css?v=12">
+<link rel="stylesheet" href="style.css?v=13">
 </head>
 <body>
 <nav class="section-nav" aria-label="Page sections" hidden>
@@ -18,7 +18,7 @@
 <section class="opening" aria-labelledby="headline">
 <div class="wrap hero">
 <div class="hero-copy">
-<p class="wordmark">WatcherLauncher</p>
+<p class="wordmark"><svg aria-hidden="true" viewBox="0 0 28 28" width="28" height="28" fill="none"><rect x="2" y="4" width="24" height="16" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M10 24h8M12 20v4m4-4v4" stroke="currentColor" stroke-linecap="round" stroke-width="1.6"/><path d="m12 8 6 4-6 4V8Z" fill="currentColor"/></svg> WatcherLauncher</p>
 <h1 id="headline">Your library.<br>Your home screen.</h1>
 <p class="lead">An Android TV launcher for media center owners. Movies, live channels, videos and music, right when you turn on the TV.</p>
 <div class="hero-actions">
@@ -36,7 +36,7 @@
 <h2 id="center">Pick up where you left off.</h2>
 <p>Bring your Plex library to the home screen. Resume a movie, see what’s new, or browse your shows without opening a separate app.</p>
 </div>
-<div class="poster-wall" aria-label="Original theatrical posters in the demo library">
+<div class="poster-wall" aria-label="Original theatrical posters in the example library">
 <img src="posters/102.webp" alt="Metropolis" width="260" height="350">
 <img src="posters/101.webp" alt="Charade" width="260" height="390">
 <img src="posters/103.webp" alt="The Kid" width="260" height="384">
@@ -46,22 +46,27 @@
 </div>
 </div>
 </section>
-<section class="showcase videos" aria-labelledby="youtube"><div class="wrap feature-panel">
-<div class="feature-copy"><p class="section-name">YouTube</p><h2 id="youtube">Back to your favourite channels.</h2><p>Browse subscriptions, recommendations and watch history from your remote. Choose what plays next and leave Shorts off unless you want them.</p></div>
+<div class="wrap feature-gallery">
+<div class="gallery-intro"><h2>What’s on your home screen</h2><p>Choose the parts you want to use. Leave the rest off.</p></div>
+<div class="feature-grid">
+<section class="showcase videos" aria-labelledby="youtube"><div class="feature-panel">
+<div class="feature-copy"><p class="section-name">YouTube</p><h3 id="youtube">Back to your favourite channels.</h3><p>Browse subscriptions, recommendations and watch history from your remote. Choose what plays next and leave Shorts off unless you want them.</p></div>
 <div class="tv-frame feature-shot"><img src="watcher-videos.webp" alt="Watcher’s YouTube tab showing real videos from NASA Goddard." width="1280" height="720"></div>
 </div></section>
-<section class="showcase audio" aria-labelledby="audio"><div class="wrap feature-panel">
-<div class="feature-copy"><p class="section-name">Audio</p><h2 id="audio">Put something on.</h2><p>Browse artists, albums and tracks from Plex. Shuffle an artist or start a genre station with one press.</p></div>
+<section class="showcase audio" aria-labelledby="audio"><div class="feature-panel">
+<div class="feature-copy"><p class="section-name">Audio</p><h3 id="audio">Put something on.</h3><p>Browse artists, albums and tracks from Plex. Shuffle an artist or start a genre station with one press.</p></div>
 <div class="tv-frame feature-shot"><img src="watcher-audio.webp" alt="Watcher’s Audio tab showing genre radio and original record artwork." width="1280" height="720"></div>
 </div></section>
-<section class="showcase live" aria-labelledby="live-tv"><div class="wrap feature-panel">
-<div class="feature-copy"><p class="section-name">Live TV</p><h2 id="live-tv">See what’s on now.</h2><p>See what’s playing now and what’s coming up in the channel guide. Connect through Plex DVR or use Tunarr directly.</p></div>
+<section class="showcase live" aria-labelledby="live-tv"><div class="feature-panel">
+<div class="feature-copy"><p class="section-name">Live TV</p><h3 id="live-tv">See what’s on now.</h3><p>See what’s playing now and what’s coming up in the channel guide. Connect through Plex DVR or use Tunarr directly.</p></div>
 <div class="tv-frame feature-shot"><img src="watcher-guide.webp" alt="Watcher’s TV schedule with a configured example lineup." width="1280" height="720"></div>
 </div></section>
-<section class="showcase games" aria-labelledby="romm"><div class="wrap feature-panel">
-<div class="feature-copy"><p class="section-name">RomM</p><h2 id="romm">Find something to play.</h2><p>Browse a RomM game library from the Games tab. Scan the setup code to enter your server address on your phone.</p></div>
+<section class="showcase games" aria-labelledby="romm"><div class="feature-panel">
+<div class="feature-copy"><p class="section-name">RomM</p><h3 id="romm">Find something to play.</h3><p>Browse a RomM game library from the Games tab. Scan the setup code to enter your server address on your phone.</p></div>
 <div class="tv-frame feature-shot"><img src="watcher-games.webp" alt="Watcher’s RomM tab showing open-source games with game artwork." width="1280" height="720"></div>
 </div></section>
+</div>
+</div>
 <section class="party" aria-labelledby="movie-night">
 <div class="wrap">
 <div class="party-copy">
