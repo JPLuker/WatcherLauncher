@@ -3,41 +3,57 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="WatcherLauncher is an Android TV launcher for Plex movies, shows and live channels.">
+<meta name="description" content="WatcherLauncher is an Android TV launcher for Plex, live TV, YouTube, music, apps and games.">
 <title>WatcherLauncher for Android TV</title>
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <header class="wrap bar">
-<a class="wordmark" href="./"><svg aria-hidden="true" viewBox="0 0 24 24" width="26" height="26"><rect x="2" y="4" width="20" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m10 8 6 3-6 3zM8 21h8" fill="currentColor" stroke="currentColor" stroke-linecap="round"/></svg>WatcherLauncher</a>
+<a class="wordmark" href="./"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><rect x="2" y="4" width="20" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m10 8 6 3-6 3zM8 21h8" fill="currentColor" stroke="currentColor" stroke-linecap="round"/></svg>WatcherLauncher</a>
 <a href="https://github.com/JPLuker/WatcherLauncher-Alpha">GitHub <span aria-hidden="true">↗</span></a>
 </header>
 <main>
 <section class="hero">
 <div class="wrap hero-layout">
 <div class="intro">
-<h1>WatcherLauncher</h1>
-<p>Your Plex movies, shows and live channels in one Android TV launcher.</p>
+<h1>Your library.<br> One launcher.</h1>
+<p>Browse Plex, live channels, YouTube and music from your Android TV remote.</p>
 <a class="button" href="https://github.com/JPLuker/WatcherLauncher-Alpha/releases/tag/source-alpha-1">View source alpha <span aria-hidden="true">↗</span></a>
 </div>
-<a class="tv image-link" href="tv-settings.webp" aria-label="Open the full-size Android TV Settings screenshot"><img src="tv-settings.webp" width="1440" height="810" alt="WatcherLauncher on an NVIDIA Shield. The TV Settings screen offers Connections, Manage libraries, Server setup, YouTube, Appearance, Apps and Features." fetchpriority="high"></a>
+<figure class="preview">
+<a class="image-link" href="tv-library.webp" aria-label="Open the full-size Android TV library screenshot"><img src="tv-library.webp" width="1280" height="720" alt="WatcherLauncher’s Android TV home screen, with a featured film and a row of movie posters." fetchpriority="high"></a>
+<figcaption>Captured in the Android TV emulator with a demo library.</figcaption>
+</figure>
 </div>
+</section>
+<section class="wrap inventory" aria-labelledby="features">
+<h2 id="features">Inside WatcherLauncher</h2>
+<dl>
+<div><dt>Movies &amp; TV</dt><dd>Browse the A–Z library, explore cast credits and manage watched status from the title menu.</dd></div>
+<div><dt>Live channels</dt><dd>See what’s on in a channel-logo guide. Use a Plex DVR or point Watcher directly at Tunarr.</dd></div>
+<div><dt>YouTube</dt><dd>Browse recommendations, subscriptions and history. Hide Shorts or choose what plays after a video.</dd></div>
+<div><dt>Audio</dt><dd>Open Plex artists, albums and tracks. Shuffle an artist or start a genre mix with one press.</dd></div>
+<div><dt>Apps &amp; games</dt><dd>Launch installed apps and hide what you don’t use. The Games tab has separate RomM and Moonlight options; account pairing and full streaming integration are still in testing.</dd></div>
+<div><dt>Set up from your phone</dt><dd>Scan a QR code for server setup, manual addresses and Plex fallback IPs. Pick a Plex profile, hide libraries and choose which features appear on the TV.</dd></div>
+<div><dt>Search &amp; discovery</dt><dd>Search Plex and YouTube separately, or browse Continue Watching, For You, Recently Added, Recently Released and seasonal shelves.</dd></div>
+<div><dt>Playback</dt><dd>Resume or start over, go to the next episode, and adjust captions, audio, playback speed or dimming from the player. YouTube also has quality controls.</dd></div>
+<div><dt>Make it yours</dt><dd>Choose a colour theme. Run Watcher as an app or as your Home launcher. Optional diagnostics are off by default and stay on the device.</dd></div>
+</dl>
 </section>
 <section class="wrap feature">
 <div class="feature-copy">
 <h2>Movie Night</h2>
-<p>Scan the TV’s QR code to browse movies on your phone. Send a trailer to the TV, then pick a movie from the trailers you’ve watched.</p>
+<p>Friends scan the TV’s QR code, browse posters on their phones and send trailers to the TV. The host can pick a movie from the trailers everyone has seen.</p>
 </div>
 <figure>
 <a class="image-link phone" href="movie-night.webp" aria-label="Open the full-size Movie Night guest screenshot"><img src="movie-night.webp" width="430" height="730" alt="Movie Night guest view with a search field and rows of movie posters."></a>
-<figcaption>Sample library. <a href="https://images.nasa.gov/">Imagery from NASA</a>.</figcaption>
 </figure>
 </section>
 <section class="wrap release">
 <h2>About the alpha</h2>
-<p>The public source is the original Plex prototype. Movie Night and the newer Android TV build are not part of that release.</p>
+<p>The public source is the original Plex prototype. The features and screenshots above show the newer Android TV work in testing, not what the source alpha ships.</p>
 </section>
 </main>
-<footer class="wrap">Independent project. Not affiliated with Plex.</footer>
+<footer class="wrap">Independent project. Not affiliated with the services shown. Demo imagery: <a href="https://images.nasa.gov/">NASA</a>.</footer>
 </body>
 </html>
