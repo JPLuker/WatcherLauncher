@@ -34,6 +34,19 @@ python3 -B -m unittest -v
 
 The prototype is not a signed standalone Windows or macOS application. Android TV firmware and host-specific behavior still need real-device testing before a general release.
 
+## Hardware test plan
+
+Start with a **current onn 4K Pro Gen 2**. Once the end-to-end workflow works, repeat it on the **current onn 4K non-Pro** for the low-memory case and the **Google TV Streamer (4K)** for Google's own firmware. Use an existing Shield for regression tests; don't buy older hardware to expand this matrix. None of these models is certified for the desktop installer yet.
+
+For each model and firmware version, record these results independently:
+
+1. **Connect and install.** Pair with the TV's own ADB prompt, select the TV, install a trusted APK and open Watcher. Verify an upgrade keeps existing Watcher settings and sign-in. A signing mismatch should leave the installed app alone.
+2. **Set Home and restore it.** Record the original launcher before changing anything. Verify the remote's Home button and a reboot. Then restore the stock launcher and check Home again. If the firmware blocks the change, leave the stock launcher enabled and report the limit. Installation can still work on that box.
+3. **Review optional apps.** Show what is installed, what can be hidden, and why each app is on the list. Start with nothing selected. Use reversible app disabling only, never uninstall, clear data, or disable the stock launcher, system services, input, or update packages.
+4. **Verify undo and everyday TV use.** Restore the original Home app and app states, including after disconnecting and reopening the desktop wizard. Check the remote, input switching, casting, store updates, and playback before marking a profile supported.
+
+Keep cleanup profiles **model- and firmware-specific**. Community debloat lists can suggest candidates to investigate, but the installer must not run their scripts or apply their lists blindly. Unsupported firmware keeps the install-only path. Publish verified capabilities separately from the device shortlist and redact device identifiers and network details from any shared test notes.
+
 ## Build desktop packages for review
 
 Run **Build WatcherLauncher Installer (review only)** manually from GitHub Actions. It produces per-platform review artifacts and does not create a release. [PyInstaller](https://pyinstaller.org/en/stable/) bundles Python and Tk into the desktop app. Keep ADB separate: use Google’s official Platform-Tools rather than redistributing them here. The release APK is also distributed separately.
