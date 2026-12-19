@@ -1,0 +1,41 @@
+# Android / Gradle (once source is added)
+.gradle/
+build/
+**/build/
+local.properties
+.idea/
+*.iml
+.cxx/
+.externalNativeBuild/
+
+# Local secrets / signing
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p12
+*.key
+*.pem
+secrets.properties
+keystore.properties
+google-services.json
+
+# IDE / OS noise
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Keep local accounts, media and signing material out of this public repository.
+/local.properties
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.apk
+*.aab
+*.log
+*.har
