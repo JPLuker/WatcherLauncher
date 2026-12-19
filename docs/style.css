@@ -85,3 +85,10 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;paddi
 }
 
 .party-tv-image{position:relative}.party-tv-image .demo-qr{position:absolute;left:60.78125%;top:45.69444%;width:23.28125%;aspect-ratio:1;height:auto;object-fit:contain;background:white;border-radius:0}
+
+.library-showcase{grid-column:1/-1}
+@media(min-width:760px){
+ .library-showcase .feature-panel{grid-template-columns:minmax(0,.9fr) minmax(0,1.35fr);grid-template-rows:1fr;align-items:center}
+ .library-showcase .feature-copy{align-self:center;padding-bottom:clamp(1.25rem,3vw,2.5rem)}
+ .library-showcase .feature-shot{margin:clamp(.8rem,2vw,1.8rem) clamp(.8rem,2vw,1.8rem) clamp(.8rem,2vw,1.8rem) 0}
+}
