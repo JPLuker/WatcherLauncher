@@ -3,57 +3,63 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="WatcherLauncher is an Android TV launcher for Plex, live TV, YouTube, music, apps and games.">
+<meta name="description" content="WatcherLauncher is a media center and launcher for Android TV.">
 <title>WatcherLauncher for Android TV</title>
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
-<header class="wrap bar">
-<a class="wordmark" href="./"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><rect x="2" y="4" width="20" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m10 8 6 3-6 3zM8 21h8" fill="currentColor" stroke="currentColor" stroke-linecap="round"/></svg>WatcherLauncher</a>
-<a href="https://github.com/JPLuker/WatcherLauncher-Alpha">GitHub <span aria-hidden="true">↗</span></a>
+<header class="bar wrap">
+<a class="brand" href="./"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><rect x="2" y="4" width="20" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m10 8 6 3-6 3zM8 21h8" fill="currentColor" stroke="currentColor" stroke-linecap="round"/></svg>WatcherLauncher</a>
+<a href="https://github.com/JPLuker/WatcherLauncher-Alpha">GitHub ↗</a>
 </header>
 <main>
-<section class="hero">
-<div class="wrap hero-layout">
-<div class="intro">
-<h1>Your library.<br> One launcher.</h1>
-<p>Browse Plex, live channels, YouTube and music from your Android TV remote.</p>
-<a class="button" href="https://github.com/JPLuker/WatcherLauncher-Alpha/releases/tag/source-alpha-1">View source alpha <span aria-hidden="true">↗</span></a>
+<section class="opening">
+<div class="wrap hero">
+<div>
+<h1>WatcherLauncher</h1>
+<p>A media center for Android TV. Movies, live channels, videos and music, all from your remote.</p>
+<a class="button" href="https://github.com/JPLuker/WatcherLauncher-Alpha/releases/tag/source-alpha-1">View source alpha ↗</a>
 </div>
-<figure class="preview">
-<a class="image-link" href="tv-library.webp" aria-label="Open the full-size Android TV library screenshot"><img src="tv-library.webp" width="1280" height="720" alt="WatcherLauncher’s Android TV home screen, with a featured film and a row of movie posters." fetchpriority="high"></a>
-<figcaption>Captured in the Android TV emulator with a demo library.</figcaption>
+<a class="tv-frame" href="classics-tv.webp" aria-label="Open full-size launcher screenshot"><img src="classics-tv.webp" alt="WatcherLauncher on Android TV, showing Metropolis and a row of original film posters." width="1280" height="720" fetchpriority="high"></a>
+</div>
+</section>
+<section class="party" aria-labelledby="movie-night">
+<div class="wrap">
+<div class="party-copy">
+<h2 id="movie-night">Movie Night</h2>
+<p>Find a movie on your phone. Send its trailer to the TV. Pick what to watch together.</p>
+</div>
+<figure class="scene" aria-label="Movie Night on a TV and two phones">
+<div class="scene-tv tv-frame"><img src="classics-tv.webp" alt="The television showing the film library." width="1280" height="720"></div>
+<div class="phone phone-search"><img src="party-search.webp" alt="A phone searching the Movie Night catalog." width="390" height="680"></div>
+<div class="phone phone-detail"><img src="party-detail.webp" alt="A second phone on the Metropolis movie page with the Send to TV button." width="390" height="680"></div>
 </figure>
 </div>
 </section>
-<section class="wrap inventory" aria-labelledby="features">
-<h2 id="features">Inside WatcherLauncher</h2>
-<dl>
-<div><dt>Movies &amp; TV</dt><dd>Browse the A–Z library, explore cast credits and manage watched status from the title menu.</dd></div>
-<div><dt>Live channels</dt><dd>See what’s on in a channel-logo guide. Use a Plex DVR or point Watcher directly at Tunarr.</dd></div>
-<div><dt>YouTube</dt><dd>Browse recommendations, subscriptions and history. Hide Shorts or choose what plays after a video.</dd></div>
-<div><dt>Audio</dt><dd>Open Plex artists, albums and tracks. Shuffle an artist or start a genre mix with one press.</dd></div>
-<div><dt>Apps &amp; games</dt><dd>Launch installed apps and hide what you don’t use. The Games tab has separate RomM and Moonlight options; account pairing and full streaming integration are still in testing.</dd></div>
-<div><dt>Set up from your phone</dt><dd>Scan a QR code for server setup, manual addresses and Plex fallback IPs. Pick a Plex profile, hide libraries and choose which features appear on the TV.</dd></div>
-<div><dt>Search &amp; discovery</dt><dd>Search Plex and YouTube separately, or browse Continue Watching, For You, Recently Added, Recently Released and seasonal shelves.</dd></div>
-<div><dt>Playback</dt><dd>Resume or start over, go to the next episode, and adjust captions, audio, playback speed or dimming from the player. YouTube also has quality controls.</dd></div>
-<div><dt>Make it yours</dt><dd>Choose a colour theme. Run Watcher as an app or as your Home launcher. Optional diagnostics are off by default and stay on the device.</dd></div>
-</dl>
-</section>
-<section class="wrap feature">
-<div class="feature-copy">
-<h2>Movie Night</h2>
-<p>Friends scan the TV’s QR code, browse posters on their phones and send trailers to the TV. The host can pick a movie from the trailers everyone has seen.</p>
+<section class="media" aria-labelledby="center">
+<div class="wrap media-layout">
+<div>
+<h2 id="center">Media center</h2>
+<p>Pick up where you left off, browse by genre, or find something in Recently Added. Search movies, shows and YouTube without leaving the launcher.</p>
+<p class="compat"><strong>Media server:</strong> Plex. Jellyfin isn’t integrated yet.</p>
 </div>
-<figure>
-<a class="image-link phone" href="movie-night.webp" aria-label="Open the full-size Movie Night guest screenshot"><img src="movie-night.webp" width="430" height="730" alt="Movie Night guest view with a search field and rows of movie posters."></a>
-</figure>
+<div class="poster-wall" aria-label="Original theatrical posters in the demo library">
+<img src="posters/102.webp" alt="Metropolis" width="260" height="350">
+<img src="posters/101.webp" alt="Charade" width="260" height="390">
+<img src="posters/103.webp" alt="The Kid" width="260" height="384">
+<img src="posters/105.webp" alt="Night of the Living Dead" width="260" height="374">
+<img src="posters/104.webp" alt="His Girl Friday" width="260" height="391">
+<img src="posters/100.webp" alt="The General" width="260" height="390">
+</div>
+</div>
 </section>
-<section class="wrap release">
-<h2>About the alpha</h2>
-<p>The public source is the original Plex prototype. The features and screenshots above show the newer Android TV work in testing, not what the source alpha ships.</p>
+<section class="wrap features" aria-label="More WatcherLauncher features">
+<div class="feature-line"><h2>Live TV &amp; YouTube</h2><p>See what’s on with a Plex DVR or direct Tunarr guide. Browse YouTube subscriptions, recommendations and history, with Shorts off by default.</p></div>
+<div class="feature-line"><h2>Music &amp; playback</h2><p>Shuffle a Plex artist or start a genre station. On video, resume, start over or skip to the next episode. Adjust captions, audio, speed and dimming from the player.</p></div>
+<div class="feature-line"><h2>Apps, games &amp; setup</h2><p>Choose which tabs, libraries and apps appear, pick a theme, or scan a QR code to configure server addresses. RomM pairing and deeper Moonlight integration are still in testing.</p></div>
 </section>
+<section class="release wrap"><h2>Source alpha</h2><p>The public repository contains the original prototype. This page shows the newer features currently being tested.</p></section>
 </main>
-<footer class="wrap">Independent project. Not affiliated with the services shown. Demo imagery: <a href="https://images.nasa.gov/">NASA</a>.</footer>
+<footer class="wrap">Independent project. <a href="artwork.html">Artwork credits</a></footer>
 </body>
 </html>
