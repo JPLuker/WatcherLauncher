@@ -3,39 +3,57 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="WatcherLauncher is an Android TV launcher and media browser in alpha development.">
-<title>WatcherLauncher Alpha</title>
-<link rel="stylesheet" href="style.css?v=2">
+<meta name="description" content="WatcherLauncher is an Android TV launcher for Plex movies, shows and live channels.">
+<title>WatcherLauncher • Android TV</title>
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
-<header class="bar"><a class="wordmark" href="./">WatcherLauncher</a><a href="https://github.com/JPLuker/WatcherLauncher-Alpha">GitHub</a></header>
+<header class="site-head"><div class="wrap bar">
+<a class="wordmark" href="./"><svg aria-hidden="true" viewBox="0 0 24 24" width="26" height="26"><rect x="2" y="4" width="20" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m10 8 6 3-6 3zM8 21h8" fill="currentColor" stroke="currentColor" stroke-linecap="round"/></svg>WatcherLauncher</a>
+<a class="repo" href="https://github.com/JPLuker/WatcherLauncher-Alpha">GitHub <span aria-hidden="true">↗</span></a>
+</div></header>
 <main>
-<section class="intro" aria-labelledby="name">
-<div class="intro-copy">
-<p class="state">Alpha development preview</p>
-<h1 id="name">WatcherLauncher</h1>
-<p>A remote-first Android TV launcher for your Plex library, live channels, videos and music.</p>
-<a class="primary" href="https://github.com/JPLuker/WatcherLauncher-Alpha#readme">Read the alpha notes</a>
-<p class="availability">No public APK is available yet.</p>
+<section class="hero" aria-labelledby="heading">
+<div class="wrap hero-layout">
+<div class="hero-copy">
+<p class="label">Android TV · Alpha</p>
+<h1 id="heading">Find something<br>to watch.</h1>
+<p class="lede">Browse your Plex movies, shows and live channels from one screen, with the remote you already use.</p>
+<a class="button" href="https://github.com/JPLuker/WatcherLauncher-Alpha/releases/tag/source-alpha-1">View source alpha <span aria-hidden="true">↗</span></a>
+<p class="caption">No public APK yet.</p>
 </div>
-<figure class="tv-preview">
-<img src="tv-preview.svg?v=1" alt="Illustration of the WatcherLauncher TV layout: navigation, featured movie and a focused poster row." width="900" height="520">
-<figcaption>TV interface illustration with sample content</figcaption>
+<figure class="tv">
+<a href="tv-preview.svg" aria-label="Open the full-size TV interface illustration"><img src="tv-preview.svg" width="900" height="520" alt="Illustrated WatcherLauncher screen showing the featured movie, navigation, and a focused Continue Watching poster." fetchpriority="high"></a>
+<figcaption>TV interface illustration · Sample library</figcaption>
 </figure>
-</section>
-<section class="features" aria-labelledby="testing">
-<h2 id="testing">What’s being tested</h2>
-<div class="feature-list">
-<div><h3>Browse with the remote</h3><p>Plex movies and TV, live channels, and the apps already on your TV.</p></div>
-<div><h3>Movie Night</h3><p>Guests browse posters on their phones and send trailers to the TV. The host picks the full movie.</p></div>
-<div><h3>Keep your current launcher</h3><p>Watcher can run as an app. Switching your default Home launcher is optional.</p></div>
 </div>
 </section>
-<section class="status" aria-labelledby="status">
-<h2 id="status">Alpha status</h2>
-<p>The public source preview is the original Plex prototype. The newer integration is still being tested separately. Movie Night browsing, RomM pairing and poster loading are not release-ready.</p>
+<section class="wrap movie-night" aria-labelledby="night">
+<figure class="guest">
+<div class="guest-screen" aria-hidden="true">
+<div class="guest-top"><span>Movie Night</span><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10" cy="10" r="5"/><path d="m14 14 5 5"/></svg></div>
+<div class="rack"><p>Staff Picks</p><div class="posters"><i></i><i></i><i></i></div></div>
+<div class="rack"><p>New Releases</p><div class="posters"><i></i><i></i><i></i></div></div>
+</div>
+<figcaption>Guest phone view · Concept illustration</figcaption>
+</figure>
+<div class="night-copy">
+<p class="label">In testing</p>
+<h2 id="night">Movie Night</h2>
+<p>Scan the QR code on the TV, browse posters on your phone and send a trailer to the big screen. The host chooses what to play.</p>
+</div>
+</section>
+<section class="wrap release" aria-labelledby="status">
+<div>
+<p class="label">Release status</p>
+<h2 id="status">Source alpha</h2>
+</div>
+<div>
+<p>The public repo contains the original Plex prototype. Movie Night, RomM pairing and the newer poster-loading changes are still being tested separately.</p>
+<a href="https://github.com/JPLuker/WatcherLauncher-Alpha">Read the project notes <span aria-hidden="true">↗</span></a>
+</div>
 </section>
 </main>
-<footer>WatcherLauncher is an independent project.</footer>
+<footer class="wrap">Independent Android TV project. Not affiliated with Plex.</footer>
 </body>
 </html>
