@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="name desc">
+<title id="name">WatcherLauncher TV interface illustration</title>
+<desc id="desc">A dark TV screen with a movie navigation bar, featured landscape and a row of six fictional posters. A bright outline shows the selected poster.</desc>
+<defs>
+<linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#1a3449"/><stop offset="1" stop-color="#496e83"/></linearGradient>
+<linearGradient id="shade"><stop stop-color="#0b121b"/><stop offset=".72" stop-color="#0b121b" stop-opacity=".07"/></linearGradient>
+<clipPath id="screen"><rect x="16" y="16" width="868" height="488" rx="16"/></clipPath>
+</defs>
+<rect width="900" height="520" rx="25" fill="#111923"/>
+<g clip-path="url(#screen)">
+<rect x="16" y="16" width="868" height="488" fill="#0c141d"/>
+<rect x="16" y="88" width="868" height="245" fill="url(#sky)"/>
+<circle cx="711" cy="144" r="31" fill="#cfdbca"/>
+<path fill="#50778b" d="M281 276l166-111 70 37 85-68 128 90 69-44 85 69v86H281z"/>
+<path fill="#31576b" d="M274 311l139-73 92 37 124-65 124 66 72-36 59 33v65H274z"/>
+<path fill="#1a394d" d="M310 335l115-42 109 8 86-25 139 26 125-18v54z"/>
+<rect x="16" y="88" width="868" height="248" fill="url(#shade)"/>
+<rect x="201" y="34" width="490" height="38" rx="18" fill="#202e3b"/>
+<rect x="266" y="37" width="87" height="32" rx="15" fill="#b9d9fc"/>
+<g font-family="system-ui,sans-serif" font-size="15" font-weight="650" fill="#d2deea" text-anchor="middle">
+<text x="236" y="58">Home</text><text x="310" y="58" fill="#142232">Movies</text><text x="385" y="58">TV</text><text x="453" y="58">Channels</text><text x="534" y="58">Videos</text><text x="606" y="58">Audio</text><text x="665" y="58">Apps</text>
+</g>
+<g fill="#eff5fb" font-family="system-ui,sans-serif">
+<text x="54" y="163" font-size="40" font-weight="750">The North Coast</text>
+<text x="56" y="194" font-size="17" fill="#b9c9d8">2026 · Adventure</text>
+<rect x="55" y="220" width="87" height="37" rx="6" fill="#b9d9fc"/>
+<path d="M69 231l11 7-11 7z" fill="#142232"/>
+<text x="88" y="244" font-size="15" fill="#142232" font-weight="700">Play</text>
+<text x="54" y="351" font-size="21" font-weight="700">Continue Watching</text>
+</g>
+<g transform="translate(54 370)">
+<g><rect width="116" height="116" rx="6" fill="#385b68"/><circle cx="85" cy="32" r="17" fill="#e3c38b"/><path d="M0 100l52-55 40 43 24-10v38H0z" fill="#172e3f"/><path d="M0 115h68" stroke="#b9d9fc" stroke-width="3"/><rect x="-3" y="-3" width="122" height="122" rx="9" stroke="#c0e0ff" fill="none" stroke-width="3"/></g>
+<g transform="translate(135)"><rect width="116" height="116" rx="6" fill="#5f596e"/><path d="M60 19l32 89H26z" fill="#d8b7a9"/><path d="M60 44l20 64H41z" fill="#6c525c"/></g>
+<g transform="translate(270)"><rect width="116" height="116" rx="6" fill="#274945"/><path d="M0 82q37-28 68-4t48 0v38H0z" fill="#6a9280"/><circle cx="36" cy="36" r="12" fill="#b1c7a2"/></g>
+<g transform="translate(405)"><rect width="116" height="116" rx="6" fill="#835c50"/><path d="M0 103l42-64 30 43 19-27 25 37v24H0z" fill="#edb88b"/></g>
+<g transform="translate(540)"><rect width="116" height="116" rx="6" fill="#304365"/><circle cx="59" cy="53" r="26" fill="#95abcb"/><path d="M27 53h63M44 22l29 62" stroke="#304365" stroke-width="3"/></g>
+<g transform="translate(675)"><rect width="116" height="116" rx="6" fill="#625347"/><path d="M12 98h92M19 81h78M27 64h62M38 47h40M49 30h18" stroke="#d5c2a0" stroke-width="6"/></g>
+</g>
+</g>
+<rect x="16" y="16" width="868" height="488" rx="16" stroke="#334454" fill="none"/>
+</svg>
