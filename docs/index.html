@@ -5,20 +5,16 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="WatcherLauncher is an Android TV launcher for media center owners.">
 <title>WatcherLauncher for Android TV</title>
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
-<header class="bar wrap" id="top">
-<a class="brand" href="./"><svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><rect x="2" y="4" width="20" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m10 8 6 3-6 3zM8 21h8" fill="currentColor" stroke="currentColor" stroke-linecap="round"/></svg>WatcherLauncher</a>
-<a href="https://github.com/JPLuker/WatcherLauncher-Alpha">GitHub ↗</a>
-</header>
 <nav class="section-nav" aria-label="Page sections" hidden>
 <div class="wrap">
 <a class="nav-home" href="#top">WatcherLauncher</a>
-<a href="#movie-night">Movie Night</a><a href="#center">Media centers</a><a href="#live-tv">Live TV</a><a href="#youtube">YouTube</a><a href="#audio">Audio</a><a href="#romm">RomM</a><a href="#setup">Setup</a><a href="#alpha">Alpha</a>
+<a href="#center">Media center</a><a href="#youtube">YouTube</a><a href="#audio">Audio</a><a href="#live-tv">Live TV</a><a href="#romm">RomM</a><a href="#movie-night">Watch Party</a><a href="#setup">Setup</a><a href="#alpha">Source</a><a href="https://github.com/JPLuker/WatcherLauncher-Alpha">GitHub ↗</a>
 </div>
 </nav>
-<main>
+<main id="top">
 <section class="opening">
 <div class="wrap hero">
 <div>
@@ -29,25 +25,11 @@
 <a class="tv-frame" href="classics-tv.webp" aria-label="Open full-size launcher screenshot"><img src="classics-tv.webp" alt="WatcherLauncher on Android TV, showing Metropolis and a row of original film posters." width="1280" height="720" fetchpriority="high"></a>
 </div>
 </section>
-<section class="party" aria-labelledby="movie-night">
-<div class="wrap">
-<div class="party-copy">
-<h2 id="movie-night">Movie Night</h2>
-<p>Scan the TV’s QR code, browse the shelves on your phone, and send a trailer to the big screen.</p>
-</div>
-<figure class="scene" aria-label="Movie Night on a TV and two phones">
-<a class="scene-tv tv-frame" href="tv-movie-night.webp" aria-label="Open the full-size Movie Night TV screenshot"><img src="tv-movie-night.webp" alt="The television in Movie Night mode, with a demo QR code that opens this website." width="1280" height="720"></a>
-<a class="phone phone-search" href="party-shelves.webp" aria-label="Open the guest browsing screenshot"><img src="party-shelves.webp" alt="A phone browsing Staff picks and genre shelves in Movie Night." width="390" height="680"></a>
-<a class="phone phone-detail" href="party-detail.webp" aria-label="Open the guest film detail screenshot"><img src="party-detail.webp" alt="A second phone on the Metropolis movie page with the Send to TV button." width="390" height="680"></a>
-</figure>
-</div>
-</section>
 <section class="media" aria-labelledby="center">
 <div class="wrap media-layout">
 <div>
 <h2 id="center">Built for your media center</h2>
-<p>WatcherLauncher works with the media center you already run. Browse your own library, pick up where you left off, and find new additions from your TV’s home screen.</p>
-<p class="compat"><strong>Plex</strong> is supported today. <strong>Jellyfin</strong> is a target for future support.</p>
+<p>Bring your Plex library to your Android TV home screen. Browse movies and shows, pick up where you left off, and find what’s new.</p>
 </div>
 <div class="poster-wall" aria-label="Original theatrical posters in the demo library">
 <img src="posters/102.webp" alt="Metropolis" width="260" height="350">
@@ -59,24 +41,43 @@
 </div>
 </div>
 </section>
-<section class="showcase live" aria-labelledby="live-tv"><div class="wrap feature-panel">
-<svg aria-hidden="true" class="feature-symbol" viewBox="0 0 160 120" fill="none"><rect x="12" y="13" width="136" height="94" rx="7"/><path d="M12 39h136M52 39v68M25 54h14m-14 18h14m-14 18h14m24-36h39m10 0h22M63 72h20m10 0h41M63 90h54m10 0h7"/></svg>
-<div><h2 id="live-tv">Live TV</h2><p>See what’s on in a channel guide with station logos. Connect through Plex DVR or use Tunarr directly.</p></div>
-</div></section>
 <section class="showcase videos" aria-labelledby="youtube"><div class="wrap feature-panel">
 <svg aria-hidden="true" class="feature-symbol" viewBox="0 0 160 120" fill="none"><rect x="16" y="24" width="128" height="72" rx="14"/><path d="m69 43 32 17-32 17z" fill="currentColor" stroke="none"/></svg>
-<div><h2 id="youtube">YouTube</h2><p>Browse subscriptions, history, and recommendations. Search for videos, choose what plays next, and keep Shorts off unless you want them.</p></div>
+<div><h2 id="youtube">YouTube</h2><p>Browse subscriptions, recommendations and watch history from your remote. Choose what plays next and leave Shorts off unless you want them.</p></div>
 </div></section>
 <section class="showcase audio" aria-labelledby="audio"><div class="wrap feature-panel">
 <svg aria-hidden="true" class="feature-symbol" viewBox="0 0 160 120" fill="none"><path d="M18 55v10m18-26v42m22-55v68m22-79v90m22-75v60m22-52v44m18-28v12"/></svg>
-<div><h2 id="audio">Audio</h2><p>Browse artists, albums, and tracks from Plex. Shuffle an artist or start a genre station with one press.</p></div>
+<div><h2 id="audio">Audio</h2><p>Browse artists, albums and tracks from Plex. Shuffle an artist or start a genre station with one press.</p></div>
+</div></section>
+<section class="showcase live" aria-labelledby="live-tv"><div class="wrap feature-panel">
+<svg aria-hidden="true" class="feature-symbol" viewBox="0 0 160 120" fill="none"><rect x="12" y="13" width="136" height="94" rx="7"/><path d="M12 39h136M52 39v68M25 54h14m-14 18h14m-14 18h14m24-36h39m10 0h22M63 72h20m10 0h41M63 90h54m10 0h7"/></svg>
+<div><h2 id="live-tv">Live TV</h2><p>See what’s playing now and what’s coming up in the channel guide. Connect through Plex DVR or use Tunarr directly.</p></div>
 </div></section>
 <section class="showcase games" aria-labelledby="romm"><div class="wrap feature-panel">
 <svg aria-hidden="true" class="feature-symbol" viewBox="0 0 160 120" fill="none"><path d="M49 34h62c13 0 23 9 26 22l7 28c4 13-5 25-18 16l-26-18H60l-26 18c-13 9-22-3-18-16l7-28c3-13 13-22 26-22zM43 59h26M56 46v26m47-18h1m17 13h1"/></svg>
-<div><h2 id="romm">RomM</h2><p>Bring your retro game library to the Games tab. Start RomM setup on your phone by scanning a QR code; account pairing is still in testing.</p></div>
+<div><h2 id="romm">RomM</h2><p>Browse a RomM game library from the Games tab. Scan the setup code to enter your server address on your phone.</p></div>
 </div></section>
-<section class="release wrap"><h2 id="setup">Setup</h2><p>Keep your existing launcher or make WatcherLauncher your Home screen. Choose which apps, libraries, and tabs appear, and set server addresses from your phone.</p></section>
-<section class="release wrap"><h2 id="alpha">Source alpha</h2><p>The public repository contains the original prototype. This page shows the newer features currently being tested.</p></section>
+<section class="party" aria-labelledby="movie-night">
+<div class="wrap">
+<div class="party-copy">
+<h2 id="movie-night">Watch Party</h2>
+<p>Scan the TV’s QR code, browse the shelves on your phone, and send a trailer to the big screen.</p>
+</div>
+<figure class="scene" aria-label="Movie Night on a TV and two phones">
+<a class="scene-tv tv-frame" href="tv-movie-night.webp" aria-label="Open the full-size Movie Night TV screenshot"><img src="tv-movie-night.webp" alt="The television in Movie Night mode, with a demo QR code that opens this website." width="1280" height="720"></a>
+<a class="phone phone-search" href="party-shelves.webp" aria-label="Open the guest browsing screenshot"><img src="party-shelves.webp" alt="A phone browsing Staff picks and genre shelves in Movie Night." width="390" height="680"></a>
+<a class="phone phone-detail" href="party-detail.webp" aria-label="Open the guest film detail screenshot"><img src="party-detail.webp" alt="A second phone on the Metropolis movie page with the Send to TV button." width="390" height="680"></a>
+</figure>
+</div>
+</section>
+<section class="setup-scene" aria-labelledby="setup"><div class="wrap setup-layout">
+<div class="setup-copy"><h2 id="setup">Setup</h2><p>Open Settings → Server setup on your TV and scan the QR code. Enter your server address and test the connection in your phone’s browser.</p></div>
+<figure class="setup-visual" aria-label="Scan a QR code and configure WatcherLauncher on your phone">
+<div class="setup-code"><img src="setup-qr.png" width="360" height="360" alt="Demo QR code that opens this website."></div>
+<a class="setup-phone" href="setup-phone.webp" aria-label="Open the full-size phone setup screenshot"><img src="setup-phone.webp" width="390" height="670" alt="Watcher’s phone setup page with server address, Live TV source and Test connection."></a>
+</figure>
+</div></section>
+<section class="release wrap"><h2 id="alpha">Source</h2><p>The public repository contains the original prototype. This page shows the newer features currently being tested.</p></section>
 </main>
 <footer class="wrap">Independent project. <a href="artwork.html">Artwork credits</a></footer>
 <script>
