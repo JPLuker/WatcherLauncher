@@ -91,3 +91,5 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;paddi
  .scene{padding-top:52%;padding-inline:6%;padding-bottom:1.5rem}.scene-tv{width:100%;left:0}
  .phone{width:88%}.phone-search{transform:translate(-19%,-12%) rotate(-8deg)}.phone-detail{transform:translate(-34%,0) rotate(6deg)}
 }
+
+.party-tv-image{position:relative}.party-tv-image .demo-qr{position:absolute;left:60.78125%;top:45.69444%;width:23.28125%;aspect-ratio:1;height:auto;object-fit:contain;background:white;border-radius:0}
