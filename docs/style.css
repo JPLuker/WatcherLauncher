@@ -20,3 +20,19 @@
 @media(max-width:760px){.showcase .feature-panel,.audio .feature-panel,.games .feature-panel{grid-template-columns:1fr;min-height:0}.feature-panel .feature-shot{order:2}.setup-devices{padding-top:38%;max-width:34rem}.setup-foreground{transform:translate(-55%,-10%) rotate(-8deg);width:40%}.source-layout{grid-template-columns:1fr}}
 
 @media(max-width:760px){.setup-devices .scene-tv img{transform:scale(1.45);transform-origin:57% 46%}}
+
+/* Keep feature sections distinct without placeholder imagery. */
+.showcase .feature-panel{min-height:0;grid-template-columns:minmax(0,.9fr) minmax(0,1.45fr);padding-block:clamp(2.65rem,6vw,5rem)}
+.showcase h2{font-size:clamp(2.15rem,4.8vw,4.15rem)}
+.feature-panel p{margin:0;max-width:46ch}
+.setup-scene{padding:clamp(3rem,6vw,5rem) 0}
+.onboarding{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.35fr);align-items:center;gap:clamp(1.5rem,5vw,4.75rem)}
+.onboarding h2{font-size:clamp(2.15rem,4.1vw,3.75rem)}
+.onboarding-steps{padding-left:1.3em;margin:1.15rem 0;font-size:1.02rem}
+.onboarding-steps li+li{margin-top:.65rem}
+.onboarding p,.onboarding-shot figcaption{font-size:.9rem;color:#365159}
+.onboarding-shot figcaption{margin-top:.6rem}
+.onboarding-shot a:focus-visible{outline-color:#183035}
+@media(max-width:760px){.showcase .feature-panel,.onboarding{grid-template-columns:1fr;gap:1rem}}
+
+.onboarding h2+p{font-size:1.02rem;color:inherit;margin-top:1.05rem}

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="WatcherLauncher is an Android TV launcher for media center owners.">
 <title>WatcherLauncher for Android TV</title>
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 <nav class="section-nav" aria-label="Page sections" hidden>
@@ -42,20 +42,16 @@
 </div>
 </section>
 <section class="showcase videos" aria-labelledby="youtube"><div class="wrap feature-panel">
-<a class="tv-frame feature-shot" href="youtube-tv.webp" aria-label="Open full-size screenshot"><img src="youtube-tv.webp" alt="The WatcherLauncher Videos tab showing the Recommendations shelf, Home, Subscriptions and History." width="1280" height="720"></a>
-<div><h2 id="youtube">YouTube</h2><p>Browse subscriptions, recommendations and watch history from your remote. Choose what plays next and leave Shorts off unless you want them.</p></div>
+<h2 id="youtube">YouTube</h2><p>Browse subscriptions, recommendations and watch history from your remote. Choose what plays next and leave Shorts off unless you want them.</p>
 </div></section>
 <section class="showcase audio" aria-labelledby="audio"><div class="wrap feature-panel">
-<a class="tv-frame feature-shot" href="audio-tv.webp" aria-label="Open full-size screenshot"><img src="audio-tv.webp" alt="The WatcherLauncher Audio tab with sample music and genre stations." width="1280" height="720"></a>
-<div><h2 id="audio">Audio</h2><p>Browse artists, albums and tracks from Plex. Shuffle an artist or start a genre station with one press.</p></div>
+<h2 id="audio">Audio</h2><p>Browse artists, albums and tracks from Plex. Shuffle an artist or start a genre station with one press.</p>
 </div></section>
 <section class="showcase live" aria-labelledby="live-tv"><div class="wrap feature-panel">
-<a class="tv-frame feature-shot" href="live-tv.webp" aria-label="Open full-size screenshot"><img src="live-tv.webp" alt="The WatcherLauncher channel guide with station logos and scheduled programmes." width="1280" height="720"></a>
-<div><h2 id="live-tv">Live TV</h2><p>See what’s playing now and what’s coming up in the channel guide. Connect through Plex DVR or use Tunarr directly.</p></div>
+<h2 id="live-tv">Live TV</h2><p>See what’s playing now and what’s coming up in the channel guide. Connect through Plex DVR or use Tunarr directly.</p>
 </div></section>
 <section class="showcase games" aria-labelledby="romm"><div class="wrap feature-panel">
-<a class="tv-frame feature-shot" href="romm-tv.webp" aria-label="Open full-size screenshot"><img src="romm-tv.webp" alt="The WatcherLauncher Games tab showing a sample RomM library." width="1280" height="720"></a>
-<div><h2 id="romm">RomM</h2><p>Browse a RomM game library from the Games tab. Scan the setup code to enter your server address on your phone.</p></div>
+<h2 id="romm">RomM</h2><p>Browse a RomM game library from the Games tab. Scan the setup code to enter your server address on your phone.</p>
 </div></section>
 <section class="party" aria-labelledby="movie-night">
 <div class="wrap">
@@ -71,11 +67,20 @@
 </div>
 </section>
 <section class="setup-scene" aria-labelledby="setup">
-<div class="wrap">
-<div class="party-copy setup-copy"><h2 id="setup">Setup</h2><p>Open Server setup on the TV, scan the QR code, and configure the connection from your phone.</p></div>
-<figure class="scene setup-devices" aria-label="Watcher setup on TV and phone">
-<a class="tv-frame scene-tv" href="setup-tv.webp" aria-label="Open full-size TV setup screenshot"><img src="setup-tv.webp" alt="Watcher’s Server setup screen with QR and two setup steps." width="1280" height="720"></a>
-<a class="phone setup-foreground" href="setup-phone.webp" aria-label="Open full-size phone setup screenshot"><img src="setup-phone.webp" alt="Watcher setup in a phone browser with the Servers and RomM tabs." width="390" height="670"></a>
+<div class="wrap onboarding">
+<div>
+<h2 id="setup">First-time setup</h2>
+<p>Open WatcherLauncher on your TV. On <strong>Set up Watcher</strong>, tick the features you want. Then choose how to continue.</p>
+<ul class="onboarding-steps">
+<li><strong>Continue</strong> opens the launcher without linking a server.</li>
+<li><strong>Connect Plex</strong> opens Plex settings, where you can link your account and pick a profile.</li>
+<li><strong>Server setup</strong> appears if you select <strong>Live TV</strong> or <strong>RomM</strong>. Scan the code on your TV to enter your Tunarr or RomM server address on your phone.</li>
+</ul>
+<p>You can add connections or change features later in Settings.</p>
+</div>
+<figure class="onboarding-shot">
+<a class="tv-frame" href="first-run-tv.webp" aria-label="Open the full-size first-run setup screenshot"><img src="first-run-tv.webp" alt="The Set up Watcher screen on a fresh install, with checkboxes for optional features and a Continue button." width="1280" height="720"></a>
+<figcaption>First launch, with Movies selected.</figcaption>
 </figure>
 </div>
 </section>
