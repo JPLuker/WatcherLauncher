@@ -11,7 +11,7 @@
 <nav class="section-nav" aria-label="Page sections" hidden>
 <div class="wrap">
 <a class="nav-home" href="#top">WatcherLauncher</a>
-<a href="#center">Home screen</a><a href="#youtube">YouTube</a><a href="#audio">Audio</a><a href="#live-tv">Live TV</a><a href="#romm">RomM</a><a href="#movie-night">Watch Party</a><a href="#setup">Setup</a><a href="#alpha">Source</a>
+<a href="#center">Home screen</a><a href="#movies-tv">Movies &amp; TV</a><a href="#youtube">YouTube</a><a href="#audio">Audio</a><a href="#live-tv">Live TV</a><a href="#romm">RomM</a><a href="#movie-night">Watch Party</a><a href="#setup">Setup</a><a href="#alpha">Source</a>
 </div>
 </nav>
 <main id="top">
@@ -22,15 +22,16 @@
 <h1 id="headline"><span>Your media.</span><span>On your TV.</span></h1>
 <p class="lead">An Android TV launcher for media center owners. Movies, live channels, videos and music, right when you turn on the TV.</p>
 <div class="hero-actions">
-<a class="button" href="https://github.com/JPLuker/WatcherLauncher/releases/tag/source-alpha-1">View the alpha <span aria-hidden="true">↗</span></a>
+<a class="button" href="https://github.com/JPLuker/WatcherLauncher/releases/tag/source-alpha-1">View alpha source <span aria-hidden="true">↗</span></a>
 <a class="quiet-link" href="#center">Explore features <span aria-hidden="true">↓</span></a>
 </div>
+<p class="alpha-note">The public alpha is source only. No APK is available.</p>
 </div>
 <figure class="hero-screen"><div class="tv-frame"><img src="classics-tv.webp" alt="WatcherLauncher on Android TV, with Metropolis featured above a shelf of film posters." width="1280" height="720" fetchpriority="high"></div></figure>
 </div>
 </section>
 <div class="wrap feature-gallery">
-<div class="gallery-intro"><h2 id="center">Your media. Front and center.</h2><p>Your movie and TV library comes first. Choose what else appears on your home screen.</p></div>
+<div class="gallery-intro"><h2 id="center">What’s on your home screen</h2><p>Your movie and TV library comes first. Choose what else appears on your home screen.</p></div>
 <div class="feature-grid">
 <section class="showcase library-showcase" aria-labelledby="movies-tv"><div class="feature-panel">
 <div class="feature-copy"><p class="section-name">Movies &amp; TV</p><h3 id="movies-tv">Pick up where you left off.</h3><p>Continue a movie or jump back into a series. Browse recommendations and recent additions from your Plex library, or go straight to the A–Z list.</p></div>
@@ -45,7 +46,7 @@
 <div class="tv-frame feature-shot"><img src="watcher-audio-library.webp" alt="Watcher’s Audio tab with a fuller library drawn from Spotify’s 2026 U.S. chart." width="1280" height="720"></div>
 </div></section>
 <section class="showcase live" aria-labelledby="live-tv"><div class="feature-panel">
-<div class="feature-copy"><p class="section-name">Live TV</p><h3 id="live-tv">See what’s on now.</h3><p>See what’s playing now and what’s coming up in the channel guide. Connect through Plex DVR or use Tunarr directly.</p></div>
+<div class="feature-copy"><p class="section-name">Live TV</p><h3 id="live-tv">See what’s on now.</h3><p>Browse the channel guide for upcoming programs. Connect through Plex DVR or use Tunarr directly.</p></div>
 <div class="tv-frame feature-shot"><img src="watcher-live-guide.webp" alt="Watcher’s expanded live channel guide showing programmes with staggered start times." width="1280" height="720"></div>
 </div></section>
 <section class="showcase games" aria-labelledby="romm"><div class="feature-panel">
@@ -72,7 +73,7 @@
 <div class="wrap onboarding">
 <div>
 <h2 id="setup">First-time setup</h2>
-<p>Open WatcherLauncher on your TV. On <strong>Set up Watcher</strong>, tick the features you want. Then choose how to continue.</p>
+<p>In the newer test build, open WatcherLauncher on your TV and choose which features to enable on <strong>Set up Watcher</strong>.</p>
 <ul class="onboarding-steps">
 <li><strong>Continue</strong> opens the launcher without linking a server.</li>
 <li><strong>Connect Plex</strong> opens Plex settings, where you can link your account and pick a profile.</li>
@@ -86,7 +87,7 @@
 </section>
 <section class="source-section"><div class="wrap source-layout">
 <h2 id="alpha">Source</h2>
-<div><p>Browse the WatcherLauncher source, read the build instructions, and follow development on GitHub. The public alpha contains the original prototype; the screenshots show a newer build.</p>
+<div><p>Browse the WatcherLauncher source, read the build instructions, and follow development on GitHub. The public alpha contains the original prototype. The screenshots and setup steps show a newer build.</p>
 <a class="button" href="https://github.com/JPLuker/WatcherLauncher">View on GitHub ↗</a></div>
 </div></section>
 </main>
@@ -95,8 +96,14 @@
 const topNav = document.querySelector('.section-nav');
 const opening = document.querySelector('.opening');
 const updateNav = () => { topNav.hidden = opening.getBoundingClientRect().bottom > 0; };
-if ('IntersectionObserver' in window) new IntersectionObserver(updateNav).observe(opening);
-else addEventListener('scroll', updateNav, {passive:true});
+let navFrame = 0;
+const queueNav = () => {
+  if (navFrame) return;
+  navFrame = requestAnimationFrame(() => { navFrame = 0; updateNav(); });
+};
+addEventListener('scroll', queueNav, {passive:true});
+addEventListener('resize', queueNav);
+addEventListener('hashchange', queueNav);
 addEventListener('pageshow', updateNav);
 updateNav();
 </script>
