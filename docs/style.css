@@ -100,9 +100,9 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;paddi
 
 .platforms-section{padding-block:clamp(2.7rem,6vw,5.2rem)}
 .platforms-heading{text-align:center}.platforms-heading h2{font-size:clamp(2.1rem,4vw,3.65rem)}.platforms-heading p{color:var(--muted);margin-top:.65rem}
-.platform-logos{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(1rem,2vw,2rem);list-style:none;margin:clamp(1.8rem,4vw,3rem) auto 0;padding:0;max-width:67rem;align-items:start;text-align:center}
-.platform-logos li{display:flex;flex-direction:column;align-items:center;gap:.4rem;font-weight:740;line-height:1.25;min-width:0}
+.platform-logos{--platform-gap:clamp(1rem,2vw,2rem);display:flex;flex-wrap:wrap;justify-content:center;gap:var(--platform-gap);list-style:none;margin:clamp(1.8rem,4vw,3rem) auto 0;padding:0;max-width:67rem;align-items:start;text-align:center}
+.platform-logos li{flex:0 0 calc((100% - 4 * var(--platform-gap)) / 5);display:flex;flex-direction:column;align-items:center;gap:.4rem;font-weight:740;line-height:1.25;min-width:0}
 .platform-mark{width:clamp(2.75rem,5vw,4.15rem);height:clamp(2.75rem,5vw,4.15rem);object-fit:contain;fill:currentColor;flex:none;margin-bottom:.35rem;color:#ebf3ff}
 .platform-tv{color:#e6effb}.platform-android{color:#78ddae}.platform-windows{color:#63b5fc}.platform-meta{color:#67aeff}.platform-car{border-radius:.5rem}.platform-logos small{font-size:.79rem;font-weight:500;color:var(--muted)}.platforms-note{text-align:center;margin-top:1.7rem}
-@media(max-width:780px){.platform-logos{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:1.8rem}}
-@media(max-width:420px){.platform-logos{gap:1.6rem .8rem}.platform-logos li{font-size:.91rem}.platform-logos small{font-size:.73rem}}
+@media(max-width:780px){.platform-logos{--platform-gap:1rem;row-gap:1.8rem}.platform-logos li{flex-basis:calc((100% - 2 * var(--platform-gap)) / 3)}}
+@media(max-width:420px){.platform-logos{--platform-gap:.8rem;row-gap:1.6rem}.platform-logos li{font-size:.91rem}.platform-logos small{font-size:.73rem}}
