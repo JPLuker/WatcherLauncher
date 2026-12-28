@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="WatcherLauncher is an Android TV launcher for media center owners.">
+<meta name="description" content="WatcherLauncher brings your movies, shows, live channels, videos, music and games together on Android TV, with more platforms in development.">
 <title>WatcherLauncher for Android TV</title>
-<link rel="stylesheet" href="style.css?v=16">
+<link rel="stylesheet" href="style.css?v=17">
 </head>
 <body>
 <nav class="section-nav" aria-label="Page sections" hidden>
 <div class="wrap">
 <a class="nav-home" href="#top">WatcherLauncher</a>
-<a href="#center">Home screen</a><a href="#movies-tv">Movies &amp; TV</a><a href="#youtube">YouTube</a><a href="#audio">Audio</a><a href="#live-tv">Live TV</a><a href="#romm">RomM</a><a href="#movie-night">Watch Party</a><a href="#setup">Setup</a><a href="#alpha">Source</a>
+<a href="#center">Home screen</a><a href="#movies-tv">Movies &amp; TV</a><a href="#youtube">YouTube</a><a href="#audio">Audio</a><a href="#live-tv">Live TV</a><a href="#virtual">Virtual stations</a><a href="#romm">RomM</a><a href="#movie-night">Watch Party</a><a href="#setup">Setup</a><a href="#platforms">Platforms</a><a href="#alpha">Source</a>
 </div>
 </nav>
 <main id="top">
@@ -20,7 +20,7 @@
 <div class="hero-copy">
 <p class="wordmark"><svg aria-hidden="true" viewBox="0 0 28 28" width="28" height="28" fill="none"><rect x="2" y="4" width="24" height="16" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M10 24h8M12 20v4m4-4v4" stroke="currentColor" stroke-linecap="round" stroke-width="1.6"/><path d="m12 8 6 4-6 4V8Z" fill="currentColor"/></svg> WatcherLauncher</p>
 <h1 id="headline"><span>Your media.</span><span>On your TV.</span></h1>
-<p class="lead">An Android TV launcher for media center owners. Movies, live channels, videos and music, right when you turn on the TV.</p>
+<p class="lead">Your movies, series, live channels, videos, music and games, right when you turn on the TV. Built around your own media libraries.</p>
 <div class="hero-actions">
 <a class="button" href="https://github.com/JPLuker/WatcherLauncher/releases/tag/source-alpha-1">View alpha source <span aria-hidden="true">↗</span></a>
 <a class="quiet-link" href="#center">Explore features <span aria-hidden="true">↓</span></a>
@@ -34,19 +34,19 @@
 <div class="gallery-intro"><h2 id="center">What’s on your home screen</h2><p>Your movie and TV library comes first. Choose what else appears on your home screen.</p></div>
 <div class="feature-grid">
 <section class="showcase library-showcase" aria-labelledby="movies-tv"><div class="feature-panel">
-<div class="feature-copy"><p class="section-name">Movies &amp; TV</p><h3 id="movies-tv">Pick up where you left off.</h3><p>Continue a movie or jump back into a series. Browse recommendations and recent additions from your Plex library, or go straight to the A–Z list.</p></div>
+<div class="feature-copy"><p class="section-name">Movies &amp; TV</p><h3 id="movies-tv">Pick up where you left off.</h3><p>Continue a movie or jump back into a series. Browse recommendations and recent additions from your Plex or Jellyfin library, or choose how you want to browse the full catalogue.</p></div>
 <div class="tv-frame feature-shot"><img src="watcher-movies-library.webp" alt="WatcherLauncher’s Movies tab on Android TV, showing the library with original film posters." width="1280" height="720"></div>
 </div></section>
 <section class="showcase videos" aria-labelledby="youtube"><div class="feature-panel">
-<div class="feature-copy"><p class="section-name">YouTube</p><h3 id="youtube">Back to your favourite channels.</h3><p>Browse subscriptions, recommendations and watch history from your remote. Choose what plays next and leave Shorts off unless you want them.</p></div>
+<div class="feature-copy"><p class="section-name">YouTube</p><h3 id="youtube">Back to your favourite channels.</h3><p>Browse subscriptions, recommendations, Watch Later and watch history from your remote. Choose what plays next and leave Shorts off unless you want them.</p></div>
 <div class="tv-frame feature-shot"><img src="watcher-youtube-fullscreen.webp" alt="Full Watcher YouTube Home screen showing two rows of five recommendations with channel names and upload dates." width="1280" height="720"></div>
 </div></section>
 <section class="showcase audio" aria-labelledby="audio"><div class="feature-panel">
-<div class="feature-copy"><p class="section-name">Audio</p><h3 id="audio">Put something on.</h3><p>Browse artists, albums and tracks from Plex. Shuffle an artist or start a genre station with one press.</p></div>
+<div class="feature-copy"><p class="section-name">Audio</p><h3 id="audio">Put something on.</h3><p>Browse artists, albums and tracks from your music library. Shuffle an artist, start a genre radio, or tune in to a continuous Virtual Radio station.</p></div>
 <div class="tv-frame feature-shot"><img src="watcher-audio-library.webp" alt="Watcher’s Audio tab with a fuller library drawn from Spotify’s 2026 U.S. chart." width="1280" height="720"></div>
 </div></section>
 <section class="showcase live" aria-labelledby="live-tv"><div class="feature-panel">
-<div class="feature-copy"><p class="section-name">Live TV</p><h3 id="live-tv">See what’s on now.</h3><p>Browse the channel guide for upcoming programs. Connect through Plex DVR or use Tunarr directly.</p></div>
+<div class="feature-copy"><p class="section-name">Live TV</p><h3 id="live-tv">See what’s on now.</h3><p>Browse the channel guide for upcoming programmes. Connect through Plex DVR or Tunarr, or tune in to Virtual TV channels built from your own library.</p></div>
 <div class="tv-frame feature-shot"><img src="watcher-live-guide.webp" alt="Watcher’s expanded live channel guide showing programmes with staggered start times." width="1280" height="720"></div>
 </div></section>
 <section class="showcase games" aria-labelledby="romm"><div class="feature-panel">
@@ -55,6 +55,13 @@
 </div></section>
 </div>
 </div>
+<section class="media" aria-labelledby="virtual">
+<div class="wrap">
+<div class="gallery-intro"><p class="section-name">Virtual TV &amp; Virtual Radio</p><h2 id="virtual">Make your own stations.</h2><p>Give your library the feel of a traditional television or radio station. Choose a channel and see what is playing now, without having to pick something every time.</p></div>
+<div class="media-layout"><div><h3>Virtual TV</h3><p class="station-description">Build continuous channels from your own films and series. Browse a programme guide, tune in partway through a show, or bring in a compatible Tunarr lineup. Watcher manages the schedule and plays media from your connected library.</p></div><div><h3>Virtual Radio</h3><p class="station-description">Create stations around your artists, genres, playlists or personal mixes. Tune in to the current track, see what comes next, and let your music keep playing.</p></div></div>
+<p class="alpha-note">Virtual stations are part of newer private test builds. Expanded station programming and phone-based editing are in development.</p>
+</div>
+</section>
 <section class="party" aria-labelledby="movie-night">
 <div class="wrap">
 <div class="party-copy">
@@ -76,8 +83,8 @@
 <p>In the newer test build, open WatcherLauncher on your TV and choose which features to enable on <strong>Set up Watcher</strong>.</p>
 <ul class="onboarding-steps">
 <li><strong>Continue</strong> opens the launcher without linking a server.</li>
-<li><strong>Connect Plex</strong> opens Plex settings, where you can link your account and pick a profile.</li>
-<li><strong>Server setup</strong> appears if you select <strong>Live TV</strong> or <strong>RomM</strong>. Scan the code on your TV to enter your Tunarr or RomM server address on your phone.</li>
+<li><strong>Connect a library</strong> to link your Plex or Jellyfin account and choose what appears in Watcher.</li>
+<li><strong>Phone setup</strong> lets you enter server details and configure supported features using the TV’s QR code. Optional features stay hidden until configured.</li>
 </ul>
 </div>
 <figure class="onboarding-shot">
@@ -85,6 +92,12 @@
 </figure>
 </div>
 </section>
+<section class="setup-scene" aria-labelledby="platforms"><div class="wrap source-layout">
+<div><p class="section-name">Platforms</p><h2 id="platforms">Watcher, wherever you watch.</h2></div>
+<div class="platform-list"><p>Android TV is the first target and the focus of development. The same media experience is being adapted for more screens, with controls designed for each device.</p>
+<dl><div><dt>Android TV / Google TV</dt><dd>First target. Private test builds in development.</dd></div><div><dt>Android phones &amp; tablets</dt><dd>Touch-friendly companion app in development.</dd></div><div><dt>Windows &amp; Linux</dt><dd>Desktop clients in development.</dd></div><div><dt>Meta Quest</dt><dd>Planned Android-based headset experience for 2D and 3D media.</dd></div><div><dt>MyCar</dt><dd>Planned driving-safe audio and parked-only video integration.</dd></div></dl>
+<p class="alpha-note">The public alpha remains source-only. No platform download is being announced yet.</p></div>
+</div></section>
 <section class="source-section"><div class="wrap source-layout">
 <h2 id="alpha">Source</h2>
 <div><p>Browse the WatcherLauncher source, read the build instructions, and follow development on GitHub. The public alpha contains the original prototype. The screenshots and setup steps show a newer build.</p>
