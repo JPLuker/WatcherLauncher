@@ -97,6 +97,12 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;paddi
 .station-description{color:var(--muted);font-size:1.04rem;margin-top:.8rem;max-width:50ch;text-wrap:pretty}
 .media[aria-labelledby="virtual"] .media-layout{align-items:start;gap:clamp(1.5rem,5vw,4.5rem)}
 .alpha-note{font-size:.9rem;color:var(--muted);margin-top:.9rem}
-.platform-list>p{color:var(--muted);max-width:49ch;margin-bottom:1.05rem}
-.platform-list dl{margin:0 0 1.1rem}.platform-list dl>div{border-top:1px solid var(--line);padding:.8rem 0;display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:.6rem 1.2rem;align-items:start}.platform-list dt{font-weight:730}.platform-list dd{color:var(--muted);margin:0}.platform-list dl>div:last-child{border-bottom:1px solid var(--line)}
-@media(max-width:570px){.platform-list dl>div{grid-template-columns:1fr;gap:.15rem}}
+
+.platforms-section{padding-block:clamp(2.7rem,6vw,5.2rem)}
+.platforms-heading{text-align:center}.platforms-heading h2{font-size:clamp(2.1rem,4vw,3.65rem)}.platforms-heading p{color:var(--muted);margin-top:.65rem}
+.platform-logos{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(1rem,2vw,2rem);list-style:none;margin:clamp(1.8rem,4vw,3rem) auto 0;padding:0;max-width:67rem;align-items:start;text-align:center}
+.platform-logos li{display:flex;flex-direction:column;align-items:center;gap:.4rem;font-weight:740;line-height:1.25;min-width:0}
+.platform-mark{width:clamp(2.75rem,5vw,4.15rem);height:clamp(2.75rem,5vw,4.15rem);object-fit:contain;fill:currentColor;flex:none;margin-bottom:.35rem;color:#ebf3ff}
+.platform-tv{color:#e6effb}.platform-android{color:#78ddae}.platform-windows{color:#63b5fc}.platform-meta{color:#67aeff}.platform-car{border-radius:.5rem}.platform-logos small{font-size:.79rem;font-weight:500;color:var(--muted)}.platforms-note{text-align:center;margin-top:1.7rem}
+@media(max-width:780px){.platform-logos{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:1.8rem}}
+@media(max-width:420px){.platform-logos{gap:1.6rem .8rem}.platform-logos li{font-size:.91rem}.platform-logos small{font-size:.73rem}}
